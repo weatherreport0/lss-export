@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://longstoryshort.app/characters/digital/000000000000000000000000",
+    "outDir": "exports/character-1",
+    "player": "Игрок 1"
+  },
+  {
+    "url": "https://longstoryshort.app/characters/digital/111111111111111111111111",
+    "outDir": "exports/character-2",
+    "player": "Игрок 2"
+  }
+]

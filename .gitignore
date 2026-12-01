@@ -1,0 +1,8 @@
+# личные данные и вход в аккаунт LSS
+.lss-browser-profile/
+exports/
+players.txt
+lss-character-jobs.json
+*.lnk
+start-codex.bat
+node_modules/
